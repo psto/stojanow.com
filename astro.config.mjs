@@ -6,6 +6,7 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   site: "https://stojanow.com/",
+  compressHTML: true,
   build: {
     inlineStylesheets: "always",
   },

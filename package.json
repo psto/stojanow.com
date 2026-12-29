@@ -14,13 +14,13 @@
     "test:watch": "vitest"
   },
   "devDependencies": {
-    "@astrojs/rss": "^4.0.17",
-    "@astrojs/sitemap": "^3.7.1",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
     "@iconify/json": "^2.2.451",
     "@playform/compress": "^0.2.2",
     "@tailwindcss/typography": "^0.5.19",
     "@typescript-eslint/parser": "^8.57.1",
-    "astro": "^6.0.6",
+    "astro": "^7.5.4",
     "astro-robots-txt": "^1.0.0",
     "autoprefixer": "^10.4.27",
     "eslint": "^10.0.3",
