@@ -40,18 +40,18 @@ const recentCTA = "All Essays";
     <ul class="mt-12 grid gap-16 pt-12 lg:grid-cols-3 lg:gap-x-12 lg:gap-y-16">
       {
         sortedEssays.map(({ data: { date, title, description }, id }) => (
-          <li>
-            <article>
-              <div class="flex items-baseline">
-                <div class="mr-8 flex text-sm leading-5 text-zinc-700 dark:text-zinc-400">
-                  <time datetime={date.toString()}>{formatDate(date)}</time>
-                </div>
-              </div>
-
+          <li class="flex flex-col">
+            <article class="flex flex-1 flex-col">
               <a
                 href={`/${id}`}
-                class="group focus:ring-brand-red dark:focus:ring-brand-red-dark block rounded focus:ring-2 focus:ring-offset-8 focus:outline-none"
+                class="group focus:outline-2 focus:outline-offset-8 focus:outline-brand-red dark:focus:outline-brand-red-dark flex flex-1 flex-col rounded"
               >
+                <div class="flex items-baseline">
+                  <div class="mr-8 flex text-sm leading-5 text-zinc-700 dark:text-zinc-400">
+                    <time datetime={date.toString()}>{formatDate(date)}</time>
+                  </div>
+                </div>
+
                 <h3 class="text-brand-red dark:text-brand-red-dark mt-4 text-xl leading-7 font-semibold filter hover:underline hover:brightness-125">
                   {title}
                 </h3>
