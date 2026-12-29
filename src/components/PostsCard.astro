@@ -21,14 +21,14 @@ const {
 >
   {
     image && (
-      <div class="shrink-0">
+      <div class="shrink-0 overflow-hidden">
         {imageAlt ? (
           <Image
             src={image}
             alt={imageAlt || ""}
             height={image.height}
             width={image.width}
-            class="h-48 w-full object-cover"
+            class="h-48 w-full object-cover motion-safe:transition-transform motion-safe:duration-[400ms] motion-safe:ease-out group-hover:motion-safe:scale-105 group-has-[a:focus-visible]:motion-safe:scale-105"
           />
         ) : (
           <Image
@@ -36,7 +36,7 @@ const {
             alt={`${title} cover`}
             height={image.height}
             width={image.width}
-            class="h-48 w-full object-cover"
+            class="h-48 w-full object-cover motion-safe:transition-transform motion-safe:duration-[400ms] motion-safe:ease-out group-hover:motion-safe:scale-105 group-has-[a:focus-visible]:motion-safe:scale-105"
           />
         )}
       </div>
@@ -46,7 +46,7 @@ const {
     <div class="flex-1">
       <div class="mt-2 block">
         <h2
-          class="text-brand-red dark:text-brand-red-dark text-xl font-semibold hover:text-gray-900 dark:hover:text-white"
+          class="text-brand-red dark:text-brand-red-dark text-xl font-semibold transition-colors duration-200 group-hover:text-gray-900 group-has-[a:focus-visible]:text-gray-900 dark:group-hover:text-white dark:group-has-[a:focus-visible]:text-white"
         >
           {title}
         </h2>
@@ -55,7 +55,7 @@ const {
     </div>
     <div class="mt-6">
       <p
-        class="text-brand-red dark:hover:text-brand-red-dark hover:text-black dark:text-white"
+        class="text-brand-red dark:text-brand-red-dark transition-colors duration-200 group-hover:text-gray-900 group-has-[a:focus-visible]:text-gray-900 dark:group-hover:text-white dark:group-has-[a:focus-visible]:text-white"
       >
         Read More
       </p>
