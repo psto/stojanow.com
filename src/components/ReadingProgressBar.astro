@@ -14,7 +14,15 @@
     }
   }
   .reading-progress-bar {
-    animation: reading-progress linear;
+    animation-name: reading-progress;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
     animation-timeline: scroll();
+    animation-range-start: 5.5rem;
+  }
+  @media (min-width: 48rem) {
+    .reading-progress-bar {
+      animation-range-start: 7.5rem;
+    }
   }
 </style>
