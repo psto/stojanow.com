@@ -16,32 +16,32 @@
   "devDependencies": {
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
-    "@iconify/json": "^2.2.451",
-    "@playform/compress": "^0.2.2",
-    "@tailwindcss/typography": "^0.5.19",
-    "@typescript-eslint/parser": "^8.57.1",
+    "@iconify/json": "^2.2.574",
+    "@playform/compress": "^0.2.6",
+    "@tailwindcss/typography": "^0.5.20",
+    "@typescript-eslint/parser": "^8.79.0",
     "astro": "^7.5.4",
     "astro-robots-txt": "^1.0.0",
-    "autoprefixer": "^10.4.27",
-    "eslint": "^10.0.3",
-    "eslint-plugin-astro": "^1.6.0",
-    "node-addon-api": "^8.6.0",
-    "node-gyp": "^12.2.0",
-    "prettier": "^3.8.1",
-    "prettier-plugin-astro": "^0.14.1",
-    "prettier-plugin-tailwindcss": "^0.7.2",
-    "sharp": "^0.34.5",
-    "typescript": "^5.9.3",
-    "unplugin-icons": "^23.0.1",
-    "vite": "^8.0.0",
-    "vitest": "^4.1.2"
+    "autoprefixer": "^10.7.1",
+    "eslint": "^10.17.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "node-addon-api": "^8.9.2",
+    "node-gyp": "^13.2.0",
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "sharp": "^0.35.6",
+    "typescript": "^6.0.3",
+    "unplugin-icons": "^24.0.1",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/psto/stojanow.com"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.2.2",
-    "tailwindcss": "^4.2.2"
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5"
   }
 }
